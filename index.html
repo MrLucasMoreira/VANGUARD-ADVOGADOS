@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VANGUARD | Advocacia e Inteligência Corporativa</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="container nav-inner">
+            <div class="logo">Vanguard</div>
+            <a href="https://wa.me/5511999999999" class="btn" style="padding: 12px 24px; font-size: 11px;">Contato Reservado</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <p class="reveal" style="color: var(--accent); text-transform: uppercase; letter-spacing: 3px; font-size: 12px; margin-bottom: 15px; font-weight: 600;">Direito Empresarial & Tributário</p>
+                <h1 class="reveal delay-1">Inteligência Jurídica para Empresas de Alta Performance.</h1>
+                <p class="reveal delay-2">Proteja seu patrimônio, otimize sua carga tributária e escale seus negócios com segurança jurídica absoluta.</p>
+                <div class="reveal delay-2">
+                    <a href="https://wa.me/5511999999999" class="btn">Agendar Consultoria Executiva</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <section class="trust-bar reveal">
+            <div class="trust-item"><strong>R$ 500M+</strong><span>Créditos Recuperados</span></div>
+            <div class="trust-item"><strong>15 Anos</strong><span>De Atuação Customizada</span></div>
+            <div class="trust-item"><strong>Sigilo</strong><span>Total e Absoluto</span></div>
+        </section>
+
+        <section class="split-section">
+            <div class="split-image reveal">
+                <img src="" alt="Sócio do Escritório">
+            </div>
+            <div class="split-text reveal delay-1">
+                <h2>A inteligência por trás do seu patrimônio.</h2>
+                <p>Nós não trabalhamos com processos em massa. A Vanguard atua como uma boutique jurídica focada exclusivamente nas dores de grandes empresários e corporações.</p>
+                <p>Seja em uma Fusão e Aquisição (M&A) complexa, ou em uma reestruturação tributária, nossa equipe de sócios seniores analisa cada vírgula para blindar o que você demorou anos para construir.</p>
+                <br>
+                <a href="https://wa.me/5511999999999" class="btn" style="background: transparent; border: 1px solid var(--accent); color: var(--accent);">Falar com um Sócio</a>
+            </div>
+        </section>
+    </div>
+
+    <section class="services">
+        <div class="container">
+            <h2 class="reveal" style="font-size: 40px; text-align: center; color: #FFF;">Nossa Expertise</h2>
+            <div class="service-grid">
+                <div class="service-card reveal">
+                    <h3>Planejamento Tributário</h3>
+                    <p>Auditoria profunda para elisão fiscal lícita, reduzindo impostos e recuperando valores pagos indevidamente nos últimos 5 anos.</p>
+                </div>
+                <div class="service-card reveal delay-1">
+                    <h3>Blindagem Patrimonial</h3>
+                    <p>Estruturação de Holdings Familiares para proteção de bens contra riscos operacionais e planejamento sucessório inteligente.</p>
+                </div>
+                <div class="service-card reveal delay-2">
+                    <h3>Fusões e Aquisições (M&A)</h3>
+                    <p>Condução jurídica de compra e venda de empresas, auditoria (Due Diligence) e elaboração de acordos complexos de acionistas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Fixo -->
+    <a href="https://wa.me/5511999999999" class="wa-float" target="_blank">
+        <svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.4 1.32 4.84l-1.39 5.08 5.18-1.36c1.4.79 3 1.25 4.7 1.25 5.46 0 9.91-4.45 9.91-9.91zm0 16.51c-1.48 0-2.93-.38-4.2-1.11l-.3-.17-2.89.76.77-2.82-.19-.3c-.8-1.27-1.22-2.75-1.22-4.28 0-4.32 3.52-7.84 7.84-7.84 4.32 0 7.84 3.52 7.84 7.84zm3.47-5.26c-.19-.1-1.12-.55-1.29-.61-.17-.06-.3-.1-.43.1-.13.19-.49.61-.6.73-.11.12-.22.14-.41.04-.19-.1-.8-.3-1.53-.94-.57-.5-.95-1.12-1.06-1.31-.11-.19-.01-.3.09-.39.09-.09.19-.22.28-.33.1-.11.13-.19.19-.31.06-.13.03-.24-.02-.33-.05-.1-.43-1.04-.59-1.42-.16-.38-.32-.32-.43-.33-.11 0-.24-.01-.37-.01-.13 0-.34.05-.51.24s-.67.66-.67 1.61.69 1.88.78 2.01c.1.13 1.37 2.09 3.31 2.93.46.2.82.32 1.1.41.46.15.89.13 1.22.08.38-.06 1.16-.47 1.32-.93.17-.46.17-.85.12-.93-.05-.08-.18-.13-.37-.22z"/></svg>
+    </a>
+
+    <script>
+        // Animação de Scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('active'); });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
